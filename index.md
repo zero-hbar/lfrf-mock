@@ -55,7 +55,7 @@ there are approximately ***13,000*** individuals or families that cannot afford 
 <!-- PayPal Block -->
   <div class="qr-block" style="text-align: center;">
   <img src="/assets/graphics/qr/paypal-qr.png" alt="Donate via PayPal QR" width="150" />
-  <p><a href="https://www.paypal.com/donate/?hosted_button_id=2W28XMRRM5CDW&source=qr" target="_blank">Donate via PayPal</a></p>
+  <p><a href="https://www.paypal.com/donate/?hosted_button_id=2W28XMRRM5CDW&source=qr" target="_blank" rel="noopener">Donate via PayPal</a></p>
   <p style="max-width: 300px; margin: 0 auto; font-size: 0.9rem;">
       <em>Support long-term healing with a one-time or recurring donation.</em><br>
       <small>Every dollar makes a difference.</small>
@@ -67,11 +67,49 @@ there are approximately ***13,000*** individuals or families that cannot afford 
   <img src="/assets/graphics/other/donation-photo.jpg" alt="Donate via Mail" width="150" />
   <p><a>Visit locations we contract with and donate in person:</a></p>
   <p style="max-width: 300px; margin: 0 auto; font-size: 0.9rem;">
-      <p><a href="https://www.openarmsbehavioralhealth.com/" target="_blank">Open Arms Behavioral Health</a></p>
+      <a href="https://www.openarmsbehavioralhealth.com/" target="_blank" rel="noopener">Open Arms Behavioral Health</a><br>
       <small>Every dollar makes a difference towards someone's mental health.</small>
-   </p>
+  </p>
+</div>
+
+  <!-- CASH APP Block -->
+<div class="qr-block" style="text-align: center;">
+  <div style="width: 150px; height: 150px; margin: 0 auto; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #00d54b; font-size: 3rem; font-weight: 700; color: #ffffff;">$</div>
+  <p><a href="https://cash.app/$LETFREEDOMREIGN2023" target="_blank" rel="noopener">Donate via Cash App</a></p>
+  <p style="max-width: 300px; margin: 0 auto; font-size: 0.9rem;">
+      <em>Send to our cashtag:</em><br>
+      <strong id="cashtag-value" style="letter-spacing: 0.03em;">$LETFREEDOMREIGN2023</strong><br>
+      <small>Every dollar makes a difference.</small>
+  </p>
+  <p>
+      <button type="button" id="cashtag-copy" style="padding: 0.4em 0.9em; background: #222; color: #fff; border: none; border-radius: 4px; font-size: 0.85rem; cursor: pointer;">Copy tag</button>
+  </p>
 </div>
 </div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const btn = document.getElementById("cashtag-copy");
+    if (!btn) return;
+    const tag = document.getElementById("cashtag-value").textContent.trim();
+
+    btn.addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(tag);
+      } catch (e) {
+        // Fallback for older browsers or non-secure contexts
+        const ta = document.createElement("textarea");
+        ta.value = tag;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      btn.textContent = "Copied";
+      setTimeout(function () { btn.textContent = "Copy tag"; }, 1800);
+    });
+  });
+</script>
 
 <!-- LFRF Donation Tracker Block -->
 <h2 style="text-align: center;">MISSION PROGRESS</h2>
@@ -135,4 +173,3 @@ there are approximately ***13,000*** individuals or families that cannot afford 
     Send Message
   </button>
 </form>
-
