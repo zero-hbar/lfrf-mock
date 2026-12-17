@@ -102,6 +102,16 @@ there are approximately ***13,000*** individuals or families that cannot afford 
   });
 </script>
 
+<!-- PHYSICAL DONATION Block -->
+<div class="qr-block" style="text-align: center; margin-top: 2rem;">
+  <img src="/assets/graphics/other/donation-photo.jpg" alt="Donate via Mail" width="150" />
+  <p><a>Visit locations we contract with and donate in person:</a></p>
+  <p style="max-width: 300px; margin: 0 auto; font-size: 0.9rem;">
+      <a href="https://www.openarmsbehavioralhealth.com/" target="_blank" rel="noopener">Open Arms Behavioral Health</a><br>
+      <small>Every dollar makes a difference towards someone's mental health.</small>
+  </p>
+</div>
+
 <!-- LFRF Donation Tracker Block -->
 <h2 style="text-align: center;">MISSION PROGRESS</h2>
 <!-- PROGRESS BAR CONTAINER -->
